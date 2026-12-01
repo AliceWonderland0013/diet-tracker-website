@@ -20,17 +20,17 @@
 <main>
   <div class="card">
     <h1>Privacy Policy</h1>
-    <p class="meta">Diet Tracker · Last updated: 28 November 2026</p>
-    <p class="lead">Diet Tracker is a food &amp; symptom diary that works entirely on your device. This policy explains what the app does — and, more importantly, what it does <strong>not</strong> — with your data.</p>
+    <p class="meta">Diet Tracker · Last updated: 1 December 2026</p>
+    <p class="lead">Diet Tracker is a food &amp; symptom diary. Everything you enter is stored on your device and, as a backup, synced automatically to a private database in <strong>your own</strong> iCloud account. This policy explains what the app does — and, more importantly, what it does <strong>not</strong> — with your data.</p>
 
     <div class="callout">
-      <strong>The short version:</strong> everything you enter stays on your iPhone or iPad. The app has no account system, makes no network connections, and uses no third‑party SDKs. We never see, collect, or transmit your data.
+      <strong>The short version:</strong> your records stay under your control. The app has no account system and uses no third‑party SDKs. The only network connection it makes is syncing your data to the private space of your own Apple&nbsp;ID on Apple’s iCloud — which is reachable only from your own devices. We never see, collect, or transmit your data.
     </div>
 
     <h2>Information the app does <em>not</em> collect</h2>
     <ul class="points">
-      <li><strong>No account.</strong> You do not need to create or sign in to any account to use Diet Tracker.</li>
-      <li><strong>No data transmission.</strong> Version 1 of the app is fully offline. It makes no network requests of any kind — there is no server, no cloud sync, and no telemetry.</li>
+      <li><strong>No account.</strong> You do not need to create or sign in to any account to use Diet Tracker. iCloud sync (where available) simply uses the Apple&nbsp;ID your device is already signed in with.</li>
+      <li><strong>No data transmission — except to your own iCloud.</strong> The app’s only network activity is syncing your records to the <em>private</em> CloudKit database inside your own iCloud account (Apple’s iCloud service). Your data is never sent to our servers or to any third party, and no telemetry of any kind is collected.</li>
       <li><strong>No analytics or advertising.</strong> The app contains no analytics, crash‑reporting, or advertising SDKs. It uses only Apple frameworks (SwiftUI, SwiftData, PDFKit).</li>
       <li><strong>No tracking.</strong> The app does not track you, does not use tracking technologies, and does not link your use to any other data.</li>
     </ul>
@@ -43,21 +43,30 @@
       <li>Daily comments and notes</li>
       <li>An optional patient profile (first name, last name, patient number)</li>
     </ul>
-    <p>All of this is stored <strong>locally on your device</strong> in a private on‑device database (Apple SwiftData). It is never sent anywhere. You are always in control of this information:</p>
+    <p>All of this is stored <strong>on your device</strong> in a private database (Apple SwiftData) and, when your device is signed in to iCloud, backed up automatically to the private database of your own iCloud account. You are always in control of this information:</p>
     <ul class="points">
       <li>Export it at any time as a PDF for your doctor (in‑app export, or shared via the standard iOS share sheet).</li>
-      <li>Edit or delete individual entries and comments in the app.</li>
-      <li>Delete everything at once by deleting the app, which removes its local database.</li>
+      <li>Edit or delete individual entries and comments in the app — deletions are synced to iCloud, too.</li>
+      <li>Deleting the app removes the on‑device copy, but <strong>your records are not lost</strong>: they remain in your iCloud account and reappear when you reinstall the app on any device signed in with the same Apple&nbsp;ID.</li>
+    </ul>
+
+    <h2>How iCloud sync works</h2>
+    <ul class="points">
+      <li><strong>Where:</strong> your records (entries, symptoms, daily comments, patient profile, and settings) are synced to the <em>private</em> CloudKit database inside your own iCloud account, using Apple’s CloudKit service.</li>
+      <li><strong>Who can access it:</strong> only devices signed in with the same Apple&nbsp;ID — which is your devices. The private database is not accessible to us (the developer) or to anyone else.</li>
+      <li><strong>Encryption:</strong> Apple stores this data encrypted, both in transit and at rest in iCloud.</li>
+      <li><strong>How it runs:</strong> automatically, in the background, whenever the device has an internet connection. Offline changes are kept on the device and sync as soon as the device is back online.</li>
+      <li><strong>Optional:</strong> the app works fully without an Apple&nbsp;ID — everything simply stays on the device and no sync takes place.</li>
     </ul>
 
     <h2>Health data</h2>
-    <p>Diet Tracker is a personal diary and is not a medical device. It does not diagnose, treat, or monitor any condition, and it does not share health data with any service, provider, or third party. The only “recipient” of your records is you — and, if you choose, the person you share an exported PDF with.</p>
+    <p>Diet Tracker is a personal diary and is not a medical device. It does not diagnose, treat, or monitor any condition, and it does not share health data with any service, provider, or third party. The only copies of your records are on your own devices and in your own iCloud account — and, if you choose, the person you share an exported PDF with.</p>
 
     <h2>Children</h2>
-    <p>The app is not directed at children and does not knowingly collect any personal information from anyone. Because no data leaves the device, there is no information we could collect about a child user.</p>
+    <p>The app is not directed at children and does not knowingly collect any personal information from anyone. Because data is stored only on the user’s own devices and in their own iCloud account, there is no information we could collect about a child user.</p>
 
     <h2>Changes to this policy</h2>
-    <p>If a future version adds features that involve data (for example, optional cloud sync), we will update this policy before those features are released and will describe exactly what is stored where and how you can control it. As of this version, none of that applies.</p>
+    <p>If a future version changes how your data is handled, we will update this policy on this page before the change is released. This version of the policy reflects the current release, which includes iCloud sync as described above.</p>
 
     <h2>Contact</h2>
     <p>Questions about privacy? Use the <a href="support.html">Support</a> page, or the “Contact Developer” button on the app’s App Store page.</p>
